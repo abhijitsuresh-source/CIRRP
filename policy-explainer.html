@@ -1,0 +1,572 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How CIRRP works step by step, the evidence behind it and its limits, the safeguards against gaming, and how the policy was scoped.">
+  <title>Policy Explainer | CIRRP: Citizen-Led Infrastructure Repair and Reimbursement</title>
+  <style id="tw">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:Red Hat Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}[multiple],[type=date],[type=datetime-local],[type=email],[type=month],[type=number],[type=password],[type=search],[type=tel],[type=text],[type=time],[type=url],[type=week],input:where(:not([type])),select,textarea{-webkit-appearance:none;-moz-appearance:none;appearance:none;background-color:#fff;border-color:#6b7280;border-width:1px;border-radius:0;padding:.5rem .75rem;font-size:1rem;line-height:1.5rem;--tw-shadow:0 0 #0000}[multiple]:focus,[type=date]:focus,[type=datetime-local]:focus,[type=email]:focus,[type=month]:focus,[type=number]:focus,[type=password]:focus,[type=search]:focus,[type=tel]:focus,[type=text]:focus,[type=time]:focus,[type=url]:focus,[type=week]:focus,input:where(:not([type])):focus,select:focus,textarea:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow);border-color:#2563eb}input::-moz-placeholder,textarea::-moz-placeholder{color:#6b7280;opacity:1}input::placeholder,textarea::placeholder{color:#6b7280;opacity:1}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-date-and-time-value{min-height:1.5em;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit,::-webkit-datetime-edit-day-field,::-webkit-datetime-edit-hour-field,::-webkit-datetime-edit-meridiem-field,::-webkit-datetime-edit-millisecond-field,::-webkit-datetime-edit-minute-field,::-webkit-datetime-edit-month-field,::-webkit-datetime-edit-second-field,::-webkit-datetime-edit-year-field{padding-top:0;padding-bottom:0}select{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3E%3C/svg%3E");background-position:right .5rem center;background-repeat:no-repeat;background-size:1.5em 1.5em;padding-right:2.5rem;-webkit-print-color-adjust:exact;print-color-adjust:exact}[multiple],[size]:where(select:not([size="1"])){background-image:none;background-position:0 0;background-repeat:unset;background-size:initial;padding-right:.75rem;-webkit-print-color-adjust:unset;print-color-adjust:unset}[type=checkbox],[type=radio]{-webkit-appearance:none;-moz-appearance:none;appearance:none;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:inline-block;vertical-align:middle;background-origin:border-box;-webkit-user-select:none;-moz-user-select:none;user-select:none;flex-shrink:0;height:1rem;width:1rem;color:#2563eb;background-color:#fff;border-color:#6b7280;border-width:1px;--tw-shadow:0 0 #0000}[type=checkbox]{border-radius:0}[type=radio]{border-radius:100%}[type=checkbox]:focus,[type=radio]:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-inset:var(--tw-empty,/*!*/ /*!*/);--tw-ring-offset-width:2px;--tw-ring-offset-color:#fff;--tw-ring-color:#2563eb;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}[type=checkbox]:checked,[type=radio]:checked{border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}[type=checkbox]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Cpath d='M12.207 4.793a1 1 0 0 1 0 1.414l-5 5a1 1 0 0 1-1.414 0l-2-2a1 1 0 0 1 1.414-1.414L6.5 9.086l4.293-4.293a1 1 0 0 1 1.414 0'/%3E%3C/svg%3E")}@media (forced-colors:active) {[type=checkbox]:checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=radio]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23fff' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='3'/%3E%3C/svg%3E")}@media (forced-colors:active) {[type=radio]:checked{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=checkbox]:checked:focus,[type=checkbox]:checked:hover,[type=radio]:checked:focus,[type=radio]:checked:hover{border-color:transparent;background-color:currentColor}[type=checkbox]:indeterminate{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3E%3Cpath stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3E%3C/svg%3E");border-color:transparent;background-color:currentColor;background-size:100% 100%;background-position:50%;background-repeat:no-repeat}@media (forced-colors:active) {[type=checkbox]:indeterminate{-webkit-appearance:auto;-moz-appearance:auto;appearance:auto}}[type=checkbox]:indeterminate:focus,[type=checkbox]:indeterminate:hover{border-color:transparent;background-color:currentColor}[type=file]{background:unset;border-color:inherit;border-width:0;border-radius:0;padding:0;font-size:unset;line-height:inherit}[type=file]:focus{outline:1px solid ButtonText;outline:1px auto -webkit-focus-ring-color}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.bottom-0{bottom:0}.left-0{left:0}.top-0{top:0}.top-gutter-lg{top:24px}.mx-auto{margin-left:auto;margin-right:auto}.mb-gutter-sm{margin-bottom:8px}.mb-gutter-xs{margin-bottom:4px}.mt-auto{margin-top:auto}.mt-gutter-md{margin-top:16px}.mt-gutter-xs{margin-top:4px}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2\.5{height:.625rem}.h-4{height:1rem}.h-auto{height:auto}.h-full{height:100%}.min-h-\[1024px\]{min-height:1024px}.min-h-screen{min-height:100vh}.w-0{width:0}.w-0\.5{width:.125rem}.w-1\/3{width:33.333333%}.w-16{width:4rem}.w-4{width:1rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-prose{max-width:65ch}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.grow{flex-grow:1}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.list-none{list-style-type:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-gutter-lg{gap:24px}.gap-gutter-md{gap:16px}.gap-gutter-sm{gap:8px}.gap-gutter-xl{gap:32px}.gap-gutter-xs{gap:4px}.gap-section{gap:48px}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-light-outline-variant>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(222 192 183/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.rounded{border-radius:8px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:12px}.rounded-sm{border-radius:4px}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-light-error{--tw-border-opacity:1;border-color:rgb(186 26 26/var(--tw-border-opacity,1))}.border-light-outline{--tw-border-opacity:1;border-color:rgb(139 113 106/var(--tw-border-opacity,1))}.border-light-outline-variant{--tw-border-opacity:1;border-color:rgb(222 192 183/var(--tw-border-opacity,1))}.border-light-secondary{--tw-border-opacity:1;border-color:rgb(0 106 99/var(--tw-border-opacity,1))}.border-warning{--tw-border-opacity:1;border-color:rgb(180 83 9/var(--tw-border-opacity,1))}.bg-light-error{--tw-bg-opacity:1;background-color:rgb(186 26 26/var(--tw-bg-opacity,1))}.bg-light-error-container{--tw-bg-opacity:1;background-color:rgb(255 218 214/var(--tw-bg-opacity,1))}.bg-light-inverse-surface{--tw-bg-opacity:1;background-color:rgb(58 45 42/var(--tw-bg-opacity,1))}.bg-light-on-surface{--tw-bg-opacity:1;background-color:rgb(36 25 22/var(--tw-bg-opacity,1))}.bg-light-primary{--tw-bg-opacity:1;background-color:rgb(120 31 0/var(--tw-bg-opacity,1))}.bg-light-secondary{--tw-bg-opacity:1;background-color:rgb(0 106 99/var(--tw-bg-opacity,1))}.bg-light-secondary-container{--tw-bg-opacity:1;background-color:rgb(153 239 229/var(--tw-bg-opacity,1))}.bg-light-surface{--tw-bg-opacity:1;background-color:rgb(255 248 246/var(--tw-bg-opacity,1))}.bg-light-surface-container-high{--tw-bg-opacity:1;background-color:rgb(249 228 222/var(--tw-bg-opacity,1))}.bg-light-surface-container-highest{--tw-bg-opacity:1;background-color:rgb(244 222 216/var(--tw-bg-opacity,1))}.bg-light-surface-container-low{--tw-bg-opacity:1;background-color:rgb(255 241 237/var(--tw-bg-opacity,1))}.bg-light-surface-container-lowest{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-warning{--tw-bg-opacity:1;background-color:rgb(180 83 9/var(--tw-bg-opacity,1))}.bg-warning-container{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.p-gutter-lg{padding:24px}.p-gutter-md{padding:16px}.p-gutter-sm{padding:8px}.px-gutter-lg{padding-left:24px;padding-right:24px}.px-gutter-md{padding-left:16px;padding-right:16px}.px-gutter-sm{padding-left:8px;padding-right:8px}.py-gutter-md{padding-top:16px;padding-bottom:16px}.py-gutter-sm{padding-top:8px;padding-bottom:8px}.py-gutter-xl{padding-top:32px;padding-bottom:32px}.py-gutter-xs{padding-top:4px;padding-bottom:4px}.pb-gutter-lg{padding-bottom:24px}.pb-gutter-md{padding-bottom:16px}.pb-gutter-sm{padding-bottom:8px}.pb-gutter-xl{padding-bottom:32px}.pb-gutter-xs{padding-bottom:4px}.pl-gutter-lg{padding-left:24px}.pt-gutter-lg{padding-top:24px}.pt-gutter-md{padding-top:16px}.pt-gutter-sm{padding-top:8px}.pt-gutter-xs{padding-top:4px}.text-left{text-align:left}.align-top{vertical-align:top}.font-body{font-family:Plus Jakarta Sans,sans-serif}.font-headline{font-family:Bitter,sans-serif}.font-label{font-family:Plus Jakarta Sans,sans-serif}.font-mono{font-family:Red Hat Mono,monospace}.font-title{font-family:Plus Jakarta Sans,sans-serif}.text-body-lg{font-size:17px;line-height:27px}.text-body-lg,.text-body-md{letter-spacing:0;font-weight:400}.text-body-md{font-size:15px;line-height:23px}.text-display-lg-mobile{font-size:30px;line-height:36px;letter-spacing:-.25px;font-weight:700}.text-headline-lg-mobile{font-size:26px;line-height:32px;letter-spacing:-.2px;font-weight:700}.text-headline-md{font-size:24px;line-height:30px;letter-spacing:-.15px;font-weight:600}.text-label-lg{font-size:14px;line-height:20px;letter-spacing:.1px;font-weight:600}.text-label-sm{font-size:12px;line-height:16px;letter-spacing:.3px;font-weight:600}.text-mono-md{font-size:14px;line-height:20px;letter-spacing:0;font-weight:500}.text-title-lg{font-size:18px;line-height:24px;letter-spacing:0;font-weight:700}.text-title-md{font-size:16px;line-height:22px;letter-spacing:0;font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.tracking-wider{letter-spacing:.05em}.text-light-inverse-on-surface{--tw-text-opacity:1;color:rgb(255 237 232/var(--tw-text-opacity,1))}.text-light-on-error-container{--tw-text-opacity:1;color:rgb(147 0 10/var(--tw-text-opacity,1))}.text-light-on-primary,.text-light-on-secondary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.text-light-on-secondary-container{--tw-text-opacity:1;color:rgb(0 111 103/var(--tw-text-opacity,1))}.text-light-on-surface{--tw-text-opacity:1;color:rgb(36 25 22/var(--tw-text-opacity,1))}.text-light-on-surface-variant{--tw-text-opacity:1;color:rgb(87 66 60/var(--tw-text-opacity,1))}.text-light-primary{--tw-text-opacity:1;color:rgb(120 31 0/var(--tw-text-opacity,1))}.text-light-secondary{--tw-text-opacity:1;color:rgb(0 106 99/var(--tw-text-opacity,1))}.text-on-warning-container{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-light-primary{accent-color:#781f00}.opacity-40{opacity:.4}.opacity-85{opacity:.85}.opacity-90{opacity:.9}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-state-change{transition-duration:.12s}.hover\:border-light-outline:hover{--tw-border-opacity:1;border-color:rgb(139 113 106/var(--tw-border-opacity,1))}.hover\:bg-light-primary-container:hover{--tw-bg-opacity:1;background-color:rgb(154 52 18/var(--tw-bg-opacity,1))}.hover\:bg-light-surface-container:hover{--tw-bg-opacity:1;background-color:rgb(255 233 228/var(--tw-bg-opacity,1))}.hover\:bg-light-surface-container-low:hover{--tw-bg-opacity:1;background-color:rgb(255 241 237/var(--tw-bg-opacity,1))}.hover\:text-light-on-surface:hover{--tw-text-opacity:1;color:rgb(36 25 22/var(--tw-text-opacity,1))}.hover\:text-light-primary-container:hover{--tw-text-opacity:1;color:rgb(154 52 18/var(--tw-text-opacity,1))}.hover\:opacity-90:hover{opacity:.9}.focus\:border-light-primary:focus{--tw-border-opacity:1;border-color:rgb(120 31 0/var(--tw-border-opacity,1))}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-light-primary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(120 31 0/var(--tw-ring-opacity,1))}.focus\:ring-light-secondary:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(0 106 99/var(--tw-ring-opacity,1))}.focus-visible\:outline:focus-visible{outline-style:solid}.focus-visible\:outline-2:focus-visible{outline-width:2px}.focus-visible\:outline-offset-2:focus-visible{outline-offset:2px}.focus-visible\:outline-light-primary:focus-visible{outline-color:#781f00}.group:hover .group-hover\:text-light-primary{--tw-text-opacity:1;color:rgb(120 31 0/var(--tw-text-opacity,1))}.peer:checked~.peer-checked\:border-light-primary{--tw-border-opacity:1;border-color:rgb(120 31 0/var(--tw-border-opacity,1))}.peer:checked~.peer-checked\:bg-light-primary{--tw-bg-opacity:1;background-color:rgb(120 31 0/var(--tw-bg-opacity,1))}.peer:checked~.peer-checked\:text-light-on-primary{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:640px){.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:w-1\/4{width:25%}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:text-display-lg{font-size:44px;line-height:50px;letter-spacing:-.5px;font-weight:700}.md\:text-headline-lg{font-size:34px;line-height:40px;letter-spacing:-.25px;font-weight:700}}@media (min-width:1024px){.lg\:block{display:block}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-\[1\.1fr_0\.9fr\]{grid-template-columns:1.1fr .9fr}.lg\:grid-cols-\[1\.2fr_0\.8fr\]{grid-template-columns:1.2fr .8fr}.lg\:grid-cols-\[220px_minmax\(0\2c 1fr\)\]{grid-template-columns:220px minmax(0,1fr)}.lg\:p-gutter-xl{padding:32px}.lg\:px-gutter-xl{padding-left:32px;padding-right:32px}.lg\:py-section{padding-top:48px;padding-bottom:48px}}@media (min-width:1280px){.xl\:grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.xl\:grid-cols-\[1\.15fr_0\.85fr\]{grid-template-columns:1.15fr .85fr}.xl\:grid-cols-\[1\.2fr_0\.8fr\]{grid-template-columns:1.2fr .8fr}.xl\:border-b-0{border-bottom-width:0}.xl\:border-r{border-right-width:1px}}</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    summary::-webkit-details-marker { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Proposal Notice Banner -->
+    <div role="note" class="bg-light-primary text-light-on-primary border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">info</span>
+          <p class="font-label text-label-lg" data-design-text-token="label-lg">
+            Proposed policy. CIRRP is not in force in any city, and no reimbursement is available today.
+          </p>
+        </div>
+        <span class="font-mono text-mono-md opacity-90" data-design-text-token="mono-md">Draft v2 · Dec 2026</span>
+      </div>
+    </div>
+
+    <!-- Masthead Header (Shared App Shell) -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex flex-col gap-gutter-xs group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="font-headline text-headline-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="headline-md">CIRRP</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Citizen-Led Infrastructure Repair &amp; Reimbursement</span>
+        </a>
+        <nav aria-label="Primary" class="flex flex-wrap items-center gap-gutter-sm">
+          <a href="index.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home &amp; Sizer</span>
+          </a>
+          <a href="policy-explainer.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Policy Explainer</span>
+          </a>
+          <a href="read-respond.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Read &amp; respond</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Broadsheet Shell: Sticky Left Index Rail + Main Content -->
+    <div class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl lg:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)] gap-gutter-xl items-start">
+
+        <!-- Sticky Section Index Rail (Desktop) -->
+        <aside class="hidden lg:block sticky top-gutter-lg" aria-label="Explainer sections">
+          <nav class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface-variant px-gutter-sm pb-gutter-xs border-b border-light-outline-variant" data-design-text-token="label-sm">Policy Explainer</span>
+            <a href="#overview" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-primary bg-light-surface-container-lowest border border-light-outline-variant" data-design-text-token="label-lg">Overview</a>
+            <a href="#steps" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">The five steps</a>
+            <a href="#evidence" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">Evidence &amp; limits</a>
+            <a href="#ideas" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">Seven ideas</a>
+            <a href="#safeguards" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">Safeguards</a>
+            <a href="#product" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">Policy as a product</a>
+            <a href="#deeper" class="px-gutter-sm py-gutter-xs rounded-sm font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change" data-design-text-token="label-lg">Read and respond</a>
+          </nav>
+        </aside>
+
+        <!-- Main Broadsheet Column -->
+        <main class="flex flex-col gap-section min-w-0">
+
+          <!-- 1. EXPLAINER HERO -->
+          <section id="overview" aria-labelledby="h1" class="flex flex-col gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl">
+            <div class="grid grid-cols-1 xl:grid-cols-[1.2fr_0.8fr] gap-gutter-xl items-start">
+              <div class="flex flex-col gap-gutter-md">
+                <h1 id="h1" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                  How CIRRP works, and where it&#39;s still thin
+                </h1>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                  CIRRP is a proposed municipal policy that lets adult residents repair minor potholes on public city roads first and claim reimbursement up to ₹2,000. Below is the step-by-step process, the evidence and its limits, the safeguards against gaming, and how the policy was scoped.
+                </p>
+                <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+                  <a href="index.html#try" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">straighten</span>
+                    <span data-design-text-token="label-lg">Try the pothole sizer</span>
+                  </a>
+                  <a href="#steps" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface border border-light-outline font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Walk through the five steps</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Key Policy Parameters Card -->
+              <aside class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Policy at a glance</h2>
+                <dl class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Minor pothole limit</dt>
+                    <dd class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">&lt; 1 m², &lt; 15 cm</dd>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Total claim cap</dt>
+                    <dd class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Up to ₹2,000</dd>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Materials / Labour</dt>
+                    <dd class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹1,500 / ₹500</dd>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Verification window</dt>
+                    <dd class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">48 hrs (if flagged)</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </section>
+
+          <!-- 2. FIVE STEPS -->
+          <section id="steps" aria-labelledby="h-steps" class="flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <h2 id="h-steps" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Five steps from pothole to payment</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">Repair first, reimburse later. Open a step to see what the policy asks for.</p>
+            </div>
+
+            <!-- COMPONENT: accordion-group -->
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm max-w-4xl">
+              <details name="steps" open class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change list-none">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">1. Identify and document</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Photograph or film the pothole beside something of known size, such as a shoe or a ruler. Record the exact location, with a landmark or GPS coordinates, and note the date and time.
+                  </p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    The photo must show length, width and depth, and the pavement around the hole.
+                  </p>
+                </div>
+              </details>
+
+              <details name="steps" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change list-none">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">2. Notify the city and the public</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Before you start, tell the Designated Authority through the CIRRP Portal and keep your reference number. Then tell the public, with a visible sign near the pothole or a post on a designated platform. Anyone, including officials, can then check the &#34;before&#34; state.
+                  </p>
+                  <div class="bg-light-surface-container-low border border-light-outline rounded p-gutter-md max-w-md flex items-center justify-between gap-gutter-md">
+                    <div class="flex flex-col gap-gutter-xs">
+                      <strong class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pothole repair planned by a concerned citizen</strong>
+                      <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">[Your name or ID], on [date]. Seeking state reimbursement. Photos and details at the code.</span>
+                    </div>
+                    <div class="shrink-0 w-16 h-16 rounded-sm border border-light-outline bg-light-surface-container-lowest flex items-center justify-center">
+                      <span class="material-symbols-outlined text-headline-md text-light-on-surface" aria-hidden="true">qr_code_2</span>
+                    </div>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    For repeat claimants and for repairs estimated above ₹1,500, a ward official may verify the pothole within 48 hours before work begins. If nobody responds in that time, you may proceed.
+                  </p>
+                </div>
+              </details>
+
+              <details name="steps" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change list-none">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">3. Repair it safely</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Buy readymade cold mix patching material (IRC:116-2014) and keep every receipt. Then:
+                  </p>
+                  <ol class="list-decimal pl-gutter-lg flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                    <li><span data-design-text-token="body-md">Set out cones, wear a high-visibility vest and gloves, and work in low-traffic hours.</span></li>
+                    <li><span data-design-text-token="body-md">Mark the area, slightly beyond the edges.</span></li>
+                    <li><span data-design-text-token="body-md">Clear all debris, dirt and standing water.</span></li>
+                    <li><span data-design-text-token="body-md">Square the edges so the patch bonds.</span></li>
+                    <li><span data-design-text-token="body-md">Fill and overfill by 2.5 to 5 cm. Layer in 7.5 cm stages if the hole is deeper.</span></li>
+                    <li><span data-design-text-token="body-md">Compact firmly until the patch is level or very slightly crowned.</span></li>
+                  </ol>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Photograph the finished repair from the same spot as the &#34;before&#34; photos.
+                  </p>
+                  <div class="bg-light-error-container text-light-on-error-container rounded p-gutter-md flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">warning</span>
+                    <p class="font-body text-body-md" data-design-text-token="body-md">
+                      <strong>No open flames near the mix.</strong> Cut-back bitumen mixes are flammable. And CIRRP is a proposal: do not repair a public road on the strength of this page.
+                    </p>
+                  </div>
+                </div>
+              </details>
+
+              <details name="steps" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change list-none">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">4. Submit your claim</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-md">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    Submit one complete package through the CIRRP Portal. Tick off what you have:
+                  </p>
+                  <ul id="docs" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Completed claim form</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Before photos or video, with scale and location</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Written estimate from a supplier or worker</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Original receipts for materials &amp; labour invoice</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">After photos or video from the same spot</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">City notification reference number</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Proof of public notice (sign photo or screenshot)</span></label></li>
+                    <li><label class="flex items-center gap-gutter-sm p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant cursor-pointer"><input type="checkbox" class="rounded-sm text-light-secondary focus:ring-light-secondary"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Bank account details for the transfer</span></label></li>
+                  </ul>
+                  <div class="flex flex-col gap-gutter-xs pt-gutter-sm">
+                    <div id="docsText" aria-live="polite" class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">0 of 8 ready</div>
+                    <div class="h-2.5 bg-light-surface-container-highest rounded-full overflow-hidden" aria-hidden="true">
+                      <div id="docsBar" class="h-full w-0 bg-light-secondary transition-all duration-state-change"></div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <details name="steps" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change list-none">
+                  <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">5. Get reimbursed</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-lg pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+                    The Designated Authority checks completeness, eligibility and quality, and may inspect the repair in person. An approved claim is typically paid by bank transfer within one week.
+                  </p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    If a claim is rejected, you get the reason. You can appeal through the portal within six months, and you keep the right to go to court.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <!-- 3. EVIDENCE -->
+          <section id="evidence" aria-labelledby="h-ev" class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <h2 id="h-ev" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">What the numbers say, and what they don&#39;t</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">The policy opens with three statistics. Here is each one with its source and its limit.</p>
+            </div>
+
+            <!-- COMPONENT: table-standard -->
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-lg">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Statistic</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">Source</span></th>
+                    <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm text-light-on-surface-variant"><span data-design-text-token="label-sm">What it does not show</span></th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md align-top font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">About 25% of central sector infrastructure projects (360 of 1,443) were behind schedule in December 2018.</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Ministry of Statistics and Programme Implementation, via PIB Release 1563582</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">These are large central projects, not potholes. They show how routine delay is, not that citizens would be faster.</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md align-top font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">9.9% of every dollar invested is wasted through poor project performance. In India the figure is 8.1%.</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Project Management Institute, Pulse of the Profession 2018</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">A survey of organisations across sectors, not a measure of road works.</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-lg py-gutter-md align-top font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">33% of Indian adults believe elected officials care what ordinary people think.</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">Pew Research Center, 2019</span></td>
+                    <td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface-variant"><span data-design-text-token="body-md">This measures perceived responsiveness, not road quality or repair speed.</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-md max-w-3xl">
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                None of this proves CIRRP works. A one-ward pilot, measured with the indicators in the policy&#39;s monitoring framework, would.
+              </p>
+            </div>
+          </section>
+
+          <!-- 4. SEVEN IDEAS -->
+          <section id="ideas" aria-labelledby="h-ideas" class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <h2 id="h-ideas" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Seven ideas behind it</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">CIRRP blends decentralised action with centralised oversight. Citizens act locally, and the state sets the rules, funds the repair and handles grievances.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Citizen empowerment and ownership</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Residents are first to see a failing road and have the most at stake. CIRRP gives them a legal and financial route to act, which turns agency into something the state recognises.</p>
+                </div>
+              </details>
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Efficiency and responsiveness</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Acting at the point of need saves the time lost to complaints, inspections and budget cycles. The state keeps oversight through standards and verification after the repair.</p>
+                </div>
+              </details>
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Shared responsibility and community partnership</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Infrastructure is a collective good. Citizens contribute through direct action as well as taxes, and that strengthens the link between residents and their local government.</p>
+                </div>
+              </details>
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Transparency and accountability</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Clear eligibility, public notices, documentation and verification keep claims credible. Public dashboards and geo-tagged photographs can reinforce trust.</p>
+                </div>
+              </details>
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Subsidiarity in action</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Problems are handled at the most local level that can solve them, by the people closest to the pothole and most aware of its context.</p>
+                </div>
+              </details>
+              <details class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Freeing state capacity for strategic priorities</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Small, numerous repairs move to willing citizens, so municipal agencies can focus on large, high-impact work without giving up accountability.</p>
+                </div>
+              </details>
+              <details class="md:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+                <summary class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md cursor-pointer hover:bg-light-surface-container-low list-none">
+                  <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Local responsiveness with systemic integration</span>
+                  <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-gutter-lg pb-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Execution is local, but the framework is state-wide. Standards stay uniform across geographies, while each city can adapt the details.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <!-- 5. SAFEGUARDS -->
+          <section id="safeguards" aria-labelledby="h-safe" class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <h2 id="h-safe" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">What stops someone digging a pothole for the cash?</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-balance" data-design-text-token="body-lg">Any scheme that pays for repairs invites gaming. Pick a way to cheat and see what the policy does about it, and where it is still thin.</p>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+              <div role="tablist" aria-label="Ways to game the policy" class="flex flex-wrap gap-gutter-xs border-b border-light-outline-variant pb-gutter-sm">
+                <button role="tab" id="t0" aria-controls="p0" aria-selected="true" tabindex="0" class="tab-btn px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg cursor-pointer transition-colors duration-state-change"><span data-design-text-token="label-lg">Damage a road on purpose</span></button>
+                <button role="tab" id="t1" aria-controls="p0" aria-selected="false" tabindex="-1" class="tab-btn px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg cursor-pointer transition-colors duration-state-change"><span data-design-text-token="label-lg">Claim the same pothole twice</span></button>
+                <button role="tab" id="t2" aria-controls="p0" aria-selected="false" tabindex="-1" class="tab-btn px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg cursor-pointer transition-colors duration-state-change"><span data-design-text-token="label-lg">Inflate the bill</span></button>
+                <button role="tab" id="t3" aria-controls="p0" aria-selected="false" tabindex="-1" class="tab-btn px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg cursor-pointer transition-colors duration-state-change"><span data-design-text-token="label-lg">Do a poor repair</span></button>
+              </div>
+              <div id="p0" role="tabpanel" aria-labelledby="t0" tabindex="0" class="mt-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg grid grid-cols-1 md:grid-cols-2 gap-gutter-lg"></div>
+            </div>
+
+            <!-- COMPONENT: card-filled -->
+            <article data-component-id="card-filled" data-component-type="card" data-component-variant="filled" class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <header>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Questions a pilot must answer</h3>
+              </header>
+              <ul class="list-disc pl-gutter-lg flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><span data-design-text-token="body-md">Who is liable if a citizen&#39;s repair fails or someone is hurt? The draft tracks safety incidents but does not assign liability.</span></li>
+                <li><span data-design-text-token="body-md">What happens on roads still under a contractor&#39;s defect-liability period? The draft does not say.</span></li>
+                <li><span data-design-text-token="body-md">How are two claims for one pothole settled? The draft does not say.</span></li>
+              </ul>
+              <p class="font-body text-body-md text-light-on-surface-variant pt-gutter-xs" data-design-text-token="body-md">
+                These are open in the current draft. Naming them is part of testing the policy.
+              </p>
+            </article>
+          </section>
+
+          <!-- 6. POLICY AS A PRODUCT -->
+          <section id="product" aria-labelledby="h-prod" class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-xs max-w-prose">
+              <h2 id="h-prod" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">The policy as a product</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-balance" data-design-text-token="body-lg">I am a product manager, so I wrote CIRRP the way I would scope a product: users, a smallest version, metrics, risks and trade-offs.</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+              <table class="w-full text-left border-collapse">
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Problem</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Small potholes wait in a city repair queue, and residents have no legitimate way to act on them.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Who it serves</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Residents who want roads fixed, local workers who can be hired, and ward officials who verify and pay.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Smallest version</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Potholes only, minor size, one adopting city or ward, paid by bank transfer.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">How success is measured</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Days from notification to repair completion, share of repairs passing inspection first time, days from claim to payment, and share of claims flagged for fraud.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Main risks</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Fraud, unsafe repairs, poor patches and unclear liability.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">Trade-offs</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Speed against verification. A low cap keeps the scheme cheap but pushes bigger holes into a slower approval route.</span></td></tr>
+                  <tr><th scope="row" class="w-1/3 md:w-1/4 px-gutter-lg py-gutter-md align-top bg-light-surface-container-low font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">What comes later</span></th><td class="px-gutter-lg py-gutter-md align-top font-body text-body-md text-light-on-surface"><span data-design-text-token="body-md">Other minor repairs, such as footpaths and streetlights, once a pilot works.</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">What changed after review</h3>
+              <ul class="list-disc pl-gutter-lg flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><span data-design-text-token="body-md"><strong>Hot mix became cold mix.</strong> Hot mix needs a plant and heating, which a citizen cannot do. The policy now specifies readymade cold mix under IRC:116-2014, which also matches its own costing.</span></li>
+                <li><span data-design-text-token="body-md"><strong>The statistics were corrected</strong> to say what their sources actually say, with the limits shown above.</span></li>
+                <li><span data-design-text-token="body-md"><strong>Fraud safeguards were added:</strong> a deliberate-damage clause, a short verification window for riskier claims, claim limits and a repeat-location flag.</span></li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- 7. READ AND RESPOND -->
+          <section id="deeper" aria-labelledby="h-deeper" class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-light-outline-variant">
+            <h2 id="h-deeper" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Read it, argue with it, or see how it was built</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Read the policy</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    The full 33 pages: philosophy, rules, step-by-step procedures, quality standards, a school curriculum plan and a monitoring framework. Tell me what you would change.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                  <a id="pdfLink" href="CIRRP_Policy_v2.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-light-surface-container-lowest text-light-primary border border-light-outline font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change"><span data-design-text-token="label-lg">Download the PDF</span></a>
+                  <a id="mailLink" href="mailto:abhijitsuresh99@gmail.com?subject=CIRRP%20feedback" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change"><span data-design-text-token="label-lg">Send feedback</span></a>
+                </footer>
+              </article>
+
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+                <div class="flex flex-col gap-gutter-sm">
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Watch the argument</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Where does the state&#39;s duty end and the citizen&#39;s begin? The reasoning behind CIRRP, on The Banyan Shades.
+                  </p>
+                </div>
+                <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+                  <a id="videoLink" href="#" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-light-surface-container-high text-light-on-surface-variant border border-light-outline-variant font-label text-label-lg cursor-not-allowed"><span data-design-text-token="label-lg">Video coming soon</span></a>
+                </footer>
+              </article>
+            </div>
+          </section>
+
+        </main>
+      </div>
+    </div>
+
+    <!-- Footer (Shared App Shell) -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-sm">
+        <p class="font-body text-body-md text-light-inverse-on-surface max-w-prose" data-design-text-token="body-md">
+          <strong>CIRRP is an independent civic policy proposal by Abhijit Suresh, a product manager.</strong> It is not a government scheme, and no city has adopted it. Costs are planning figures, and local prices will differ. Do not repair public roads on the strength of this site.
+        </p>
+        <p class="font-body text-body-md text-light-inverse-on-surface opacity-85" data-design-text-token="body-md">
+          From The Banyan Shades, a YouTube channel on Indian history, the constitution and politics. Last updated December 2026.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+  (function(){
+    "use strict";
+    var $ = function(id){ return document.getElementById(id); };
+
+    var docBoxes = document.querySelectorAll("#docs input");
+    function docs(){
+      var n = 0; Array.prototype.forEach.call(docBoxes, function(b){ if (b.checked) n++; });
+      var total = docBoxes.length;
+      $("docsText").textContent = n === total ? "All " + total + " ready. Submit through the CIRRP Portal." : n + " of " + total + " ready";
+      $("docsBar").style.width = (n / total * 100) + "%";
+    }
+    Array.prototype.forEach.call(docBoxes, function(b){ b.addEventListener("change", docs); });
+
+    var SAFE = [
+      {
+        by: ["A deliberate-damage clause: the claim is rejected, paid amounts are recovered, the claimant is barred and the matter can be referred for legal action.",
+             "Dated and located before photos, taken next to an object for scale.",
+             "A 48-hour verification window for repeat claimants and for repairs estimated above ₹1,500.",
+             "A repeat-location flag that triggers a physical inspection."],
+        gap: "A first-time claimant with a small estimate can start without anyone checking first. Claim limits and random inspections have to cover that case."
+      },
+      {
+        by: ["Public notice and a city reference number before work starts.",
+             "A repeat-location flag for the same spot.",
+             "A monthly limit on claims per person and per bank account."],
+        gap: "The draft does not say how two people claiming one pothole are settled. A pilot should test duplicate detection."
+      },
+      {
+        by: ["Original receipts for materials and an invoice for any labour.",
+             "Caps of ₹1,500 for materials and ₹500 for labour, set from a local price survey.",
+             "Random physical inspections and audits.",
+             "Monitoring of the gap between estimated and reimbursed cost, and of the share of claims flagged for fraud."],
+        gap: "The caps limit the damage from any one claim, but receipts can still be faked. Audits and the flag rate are the real check."
+      },
+      {
+        by: ["Published quality standards: clean, approved material, compacted, level, no spillage.",
+             "Photo checks on the finished work and, where needed, inspection.",
+             "A follow-up inspection three months later, and tracking of repairs that need rework.",
+             "Repeated failed repairs by one person can be flagged for review."],
+        gap: "The draft tracks safety incidents but does not say who is liable when a repair fails."
+      }
+    ];
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab-btn"));
+    var panel = $("p0");
+    function showTab(i){
+      tabs.forEach(function(b, j){
+        var sel = i === j;
+        b.setAttribute("aria-selected", String(sel));
+        b.tabIndex = sel ? 0 : -1;
+        b.className = sel
+          ? "tab-btn px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg cursor-pointer transition-colors duration-state-change"
+          : "tab-btn px-gutter-md py-gutter-sm rounded bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg cursor-pointer transition-colors duration-state-change";
+      });
+      panel.setAttribute("aria-labelledby", "t" + i);
+      var d = SAFE[i];
+      panel.innerHTML = "";
+      var a = document.createElement("div");
+      var h = document.createElement("h3"); h.className = "font-title text-title-lg text-light-on-surface mb-gutter-sm"; h.textContent = "What catches it"; a.appendChild(h);
+      var ul = document.createElement("ul"); ul.className = "list-disc pl-gutter-lg flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface";
+      d.by.forEach(function(x){ var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
+      a.appendChild(ul);
+      var b = document.createElement("div"); b.className = "bg-light-surface-container-low rounded p-gutter-md flex flex-col gap-gutter-xs";
+      var h2 = document.createElement("h3"); h2.className = "font-title text-title-lg text-light-on-surface"; h2.textContent = "Where it is thin"; b.appendChild(h2);
+      var g = document.createElement("p"); g.className = "font-body text-body-md text-light-on-surface-variant"; g.textContent = d.gap; b.appendChild(g);
+      panel.appendChild(a); panel.appendChild(b);
+    }
+    tabs.forEach(function(b, i){
+      b.addEventListener("click", function(){ showTab(i); });
+      b.addEventListener("keydown", function(e){
+        var n = i;
+        if (e.key === "ArrowRight") n = (i + 1) % tabs.length;
+        else if (e.key === "ArrowLeft") n = (i - 1 + tabs.length) % tabs.length;
+        else return;
+        e.preventDefault(); showTab(n); tabs[n].focus();
+      });
+    });
+
+    showTab(0);
+    docs();
+  })();
+  </script>
+
+
+</body></html>
