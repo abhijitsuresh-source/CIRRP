@@ -8,7 +8,7 @@ The design comes from a Google Stitch export. The site is plain static HTML with
 
 | File | What it is |
 |---|---|
-| `index.html` | Home & Sizer: hero, pothole sizer, eligibility checker, five steps, evidence, safeguards, policy as a product, what changed after review |
+| `index.html` | Home & Sizer: hero, plain-language intro ("What is CIRRP?"), pothole sizer, eligibility checker, five steps, evidence, safeguards, and policy as a product |
 | `policy-explainer.html` | Same content without the sizer, with a "Policy at a glance" card |
 | `read-respond.html` | Page-by-page guide to the PDF, video essay block, feedback form, about the proposal |
 | `CIRRP_Policy_v2.pdf` | The 33-page v2 policy (Google Drive export) |
